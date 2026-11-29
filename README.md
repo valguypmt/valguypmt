@@ -1,9 +1,7 @@
 <div align="center">
 
-  <a href="https://valguy.vercel.app/"><img src="https://capsule-render.vercel.app/api?type=waving&color=ff0000&customColorList=ff0000,990000,0d1117&height=200&section=header&text=⚡%20Hi!%20I'm%20Valguy!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Header Banner"/></a>
+[![Valguy Banner](banner.svg)](https://valguy.vercel.app)
 
-  <a href="https://valguy.vercel.app/"><img src="https://img.shields.io/badge/InfoSec_Student-Can_Tho_University_🎓-ff2a2a?style=for-the-badge&labelColor=0d1117" alt="CTU InfoSec"/></a>
-  <br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/valguypmt/valguypmt/output/github-contribution-grid-snake-dark.svg?v=3" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/valguypmt/valguypmt/output/github-contribution-grid-snake-dark.svg?v=3" />

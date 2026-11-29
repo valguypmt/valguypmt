@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="100%" height="100%">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="1.5" y="1.5" width="897" height="177" rx="14" ry="14" />
+    </clipPath>
+
+    <clipPath id="typeClip">
+      <rect class="reveal" x="0" y="0" width="800" height="64" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .typing-text {
+      font-family: 'Fira Code', Consolas, Monaco, monospace;
+      font-size: 38px;
+      font-weight: 700;
+      fill: #ffffff;
+    }
+
+    .drift {
+      animation: floatShape 9s ease-in-out infinite;
+    }
+    @keyframes floatShape {
+      0%, 100% { transform: translateY(0px); }
+      50%      { transform: translateY(-5px); }
+    }
+
+    /* 12s cycle (3s per line) */
+    .line1 { animation: show1 12s infinite; }
+    .line2 { animation: show2 12s infinite; }
+    .line3 { animation: show3 12s infinite; }
+    .line4 { animation: show4 12s infinite; }
+
+    @keyframes show1 { 0%, 24% { opacity: 1; } 25%, 100% { opacity: 0; } }
+    @keyframes show2 { 0%, 24% { opacity: 0; } 25%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes show3 { 0%, 49% { opacity: 0; } 50%, 74% { opacity: 1; } 75%, 100% { opacity: 0; } }
+    @keyframes show4 { 0%, 74% { opacity: 0; } 75%, 99% { opacity: 1; } 100% { opacity: 0; } }
+
+    .reveal {
+      animation: typeSweep 3s steps(28, end) infinite;
+    }
+    @keyframes typeSweep {
+      0% { width: 0px; }
+      45% { width: 800px; }
+      80% { width: 800px; }
+      95%, 100% { width: 0px; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="180" fill="#0d1117" />
+
+    
+    <g class="drift">
+      <circle cx="135" cy="90" r="58" fill="#ff1e38" fill-opacity="0.22" />
+      <circle cx="165" cy="64" r="20" fill="#ff6b2b" fill-opacity="0.28" />
+      <rect x="705" y="36" width="96" height="96" rx="18" fill="#ff1e38" fill-opacity="0.22" transform="rotate(15 753 84)" />
+      <polygon points="665,138 725,42 785,138" fill="#ff4d6d" fill-opacity="0.16" />
+    </g>
+
+    
+    <svg x="50" y="58" width="800" height="64">
+      <g clip-path="url(#typeClip)">
+        <text x="400" y="45" text-anchor="middle" class="typing-text line1">Hey there!</text>
+        <text x="400" y="45" text-anchor="middle" class="typing-text line2">I'm Valguy!</text>
+        <text x="400" y="45" text-anchor="middle" class="typing-text line3">Infomation security major!</text>
+        <text x="400" y="45" text-anchor="middle" class="typing-text line4">Can Tho University Student!</text>
+      </g>
+    </svg>
+  </g>
+
+  <rect x="1.5" y="1.5" width="897" height="177" rx="14" ry="14" fill="none" stroke="#ff2a4b" stroke-width="2" stroke-opacity="0.9" />
+</svg>
