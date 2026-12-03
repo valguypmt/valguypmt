@@ -32,8 +32,6 @@
 
 ### 🚀 Featured Projects
 
-### 🚀 Featured Projects
-
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **Simple Auto Backup** | A windows app for creating manual and scheduled backups of the files and folders you care about. | `C#` `.NET 10` `WPF` | [<img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" />](https://github.com/valguypmt/simple-auto-backup)|
