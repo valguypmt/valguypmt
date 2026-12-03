@@ -32,11 +32,14 @@
 
 ### 🚀 Featured Projects
 
+### 🚀 Featured Projects
+
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Sullivan Server Website** | Complete web portal and ecosystem built for our simple Minecraft community servers. | `HTML` `CSS` `JS` | [<img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" />](https://github.com/valguypmt/SullivanServer) [<img src="https://img.shields.io/badge/Live_Deploy-181717?style=flat-square&logo=vercel&logoColor=white" />](https://sullivan.vercel.app) |
-| **CTU Student Management System (CT005D05 Coursework)** | Online Student Account Management & Verification Portal built with HTML/CSS/JS and Supabase Backend for CTU CT005D05 course. | `HTML` `CSS` `JS` `PostgreSQL` | [<img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" />](https://github.com/valguypmt/Project-26-27HK1-CT005D05) [<img src="https://img.shields.io/badge/Live_Deploy-181717?style=flat-square&logo=vercel&logoColor=white" />](https://ctu-htql.vercel.app/) |
+| **Simple Auto Backup** | A windows app for creating manual and scheduled backups of the files and folders you care about. | `C#` `.NET 10` `WPF` | [<img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" />](https://github.com/valguypmt/simple-auto-backup)|
 | **Valguy's Portfolio** | My personal portfolio website, featuring information about me, my journey, projects, and ways to get in touch. | `HTML` `CSS` `JS` `threejs` `Vite` | [<img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" />](https://github.com/valguypmt/Valguypmt-Portfolio) [<img src="https://img.shields.io/badge/Live_Deploy-181717?style=flat-square&logo=vercel&logoColor=white" />](https://valguy.vercel.app/) |
+| **CTU Student Management System (CT005D05 Coursework)** | Online Student Account Management & Verification Portal built with HTML/CSS/JS and Supabase Backend for CTU CT005D05 course. | `HTML` `CSS` `JS` `PostgreSQL` | [<img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" />](https://github.com/valguypmt/Project-26-27HK1-CT005D05) [<img src="https://img.shields.io/badge/Live_Deploy-181717?style=flat-square&logo=vercel&logoColor=white" />](https://ctu-htql.vercel.app/) |
+| **Sullivan Server Website** | Complete web portal and ecosystem built for our simple Minecraft community servers. | `HTML` `CSS` `JS` | [<img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" />](https://github.com/valguypmt/SullivanServer) [<img src="https://img.shields.io/badge/Live_Deploy-181717?style=flat-square&logo=vercel&logoColor=white" />](https://sullivan.vercel.app) |
 
 <hr>
 
@@ -79,5 +82,5 @@
 <hr>
 
 <div align="center">
-  <sub><font color="#ff4d4d"><i>💻 “Trying my best, each commit at a time!” ✨</i></font></sub>
+  <sub><font color="#ff4d4d">💻 “Trying my best, each commit at a time!” ✨</font></sub>
 </div>
