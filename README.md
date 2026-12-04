@@ -45,7 +45,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=valguypmt&show_icons=true&rank_icon=github&title_color=ff2a2a&icon_color=ff4d4d&text_color=ffffff&bg_color=0d1117&border_color=30363d" height="170" alt="My GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=valguypmt&layout=compact&title_color=ff2a2a&text_color=ffffff&bg_color=0d1117&border_color=30363d" height="170" alt="Most Used Languages" />
+ <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=valguypmt&layout=compact&title_color=ff2a2a&text_color=ffffff&bg_color=0d1117&border_color=30363d" height="170" alt="Most Used Languages" />
 </p>
 
 <p align="center">
