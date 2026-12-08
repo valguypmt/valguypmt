@@ -14,7 +14,7 @@
 
 <hr>
 
-## 🧰 Technologies I Use
+### 🧰 Technologies I Use
 
 <p><strong>Languages:</strong>
   <img src="https://img.shields.io/badge/JavaScript-1e2327?style=flat-square&logo=javascript&logoColor=f7df1e" alt="JavaScript" />
