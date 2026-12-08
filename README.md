@@ -14,19 +14,57 @@
 
 <hr>
 
-### 🔨 What I'm Up To
+## 🧰 Technologies I Use
 
-- 🛡️ **Tinkering with Systems:** Constantly exploring how operating systems, networks, web stacks, and security fundamentals piece together from scratch.
-- 🧪 **Practical Problem-Solving:** My favorite way to learn is by doing, building real tools for real problems, documenting the process on GitHub, breaking files, fixing them, and leveling up and learning more stuff along the way!
-- 🎯 **Long-Term Goals:** Grinding for strong academics, stacking practical certs, and building the practical muscle needed to solve real problems out in the industry.
+<p><strong>Languages:</strong>
+  <img src="https://img.shields.io/badge/JavaScript-1e2327?style=flat-square&logo=javascript&logoColor=f7df1e" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-1e2327?style=flat-square&logo=typescript&logoColor=3178c6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/HTML5-1e2327?style=flat-square&logo=html5&logoColor=e34f26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1e2327?style=flat-square&logo=css3&logoColor=1572b6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/C%23-1e2327?style=flat-square&logo=csharp&logoColor=9b4f96" alt="C sharp" />
+  <img src="https://img.shields.io/badge/Python-1e2327?style=flat-square&logo=python&logoColor=3776ab" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-1e2327?style=flat-square" alt="SQL" />
+</p>
+
+<p><strong>Runtime:</strong>
+  <img src="https://img.shields.io/badge/Node.js-1e2327?style=flat-square&logo=nodedotjs&logoColor=5fa04e" alt="Node.js" />
+  <img src="https://img.shields.io/badge/.NET-1e2327?style=flat-square&logo=dotnet&logoColor=512bd4" alt=".NET" />
+</p>
+
+<p><strong>Frameworks &amp; platforms:</strong>
+  <img src="https://img.shields.io/badge/React-1e2327?style=flat-square&logo=react&logoColor=61dafb" alt="React" />
+  <img src="https://img.shields.io/badge/WPF-1e2327?style=flat-square&logo=windows&logoColor=0078d4" alt="WPF" />
+</p>
+
+<p><strong>Libraries:</strong>
+  <img src="https://img.shields.io/badge/Vite-1e2327?style=flat-square&logo=vite&logoColor=646cff" alt="Vite" />
+  <img src="https://img.shields.io/badge/Three.js-1e2327?style=flat-square&logo=threedotjs&logoColor=ffffff" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Lenis-1e2327?style=flat-square" alt="Lenis" />
+</p>
+
+<p><strong>Tools:</strong>
+  <img src="https://img.shields.io/badge/Git-1e2327?style=flat-square&logo=git&logoColor=f05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-1e2327?style=flat-square&logo=github&logoColor=ffffff" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-1e2327?style=flat-square&logo=visualstudiocode&logoColor=007acc" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Vercel-1e2327?style=flat-square&logo=vercel&logoColor=ffffff" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Supabase-1e2327?style=flat-square&logo=supabase&logoColor=3fcf8e" alt="Supabase" />
+</p>
+
+<p><strong>Linux Distros:</strong>
+  <img src="https://img.shields.io/badge/Ubuntu-1e2327?style=flat-square&logo=ubuntu&logoColor=e95420" alt="Ubuntu" />
+  <img src="https://img.shields.io/badge/Arch-1e2327?style=flat-square&logo=archlinux&logoColor=1793d1" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/Linux_Mint-1e2327?style=flat-square&logo=linuxmint&logoColor=87cf3e" alt="Linux Mint" />
+  <img src="https://img.shields.io/badge/Pop!_OS-1e2327?style=flat-square&logo=popos&logoColor=48b9c7" alt="Pop!_OS" />
+  <img src="https://img.shields.io/badge/Debian-1e2327?style=flat-square&logo=debian&logoColor=a81d33" alt="Debian" />
+</p>
 
 <hr>
 
-### 📚 Currently Exploring & Learning
+### 📚 Currently Learning
 
-- 🔐 **InfoSec & Cybersecurity Fundamentals**
-- 🖥️ **Linux Administration & Computer Networking**
-- 🌐 **Full-Stack Web Development & Automation Scripting**
+- 🖥️ **Linux & Systems:** System administration, Shell, Bash, and automatic scripting
+- 🏗️ **Project Architecture:** Maintainable projects, clean code, and workflow
+- 🚀 **Modern Tech Stack:** Modern infrastructure and effective development tools
 
 <hr>
 
