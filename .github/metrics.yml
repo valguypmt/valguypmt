@@ -1,0 +1,73 @@
+name: GitHub Metrics
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: valguypmt
+          template: classic
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Ho_Chi_Minh
+          config_twemoji: yes
+
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+
+          plugin_languages: yes
+          plugin_languages_limit: 6
+          plugin_languages_sections: most-used
+          plugin_languages_details: bytes-size, percentage
+
+          extras_css: |
+            svg {
+              --color-calendar-graph-day-bg: #161b22;
+              --color-calendar-graph-day-L1-bg: #4a1216;
+              --color-calendar-graph-day-L2-bg: #8a1921;
+              --color-calendar-graph-day-L3-bg: #cc222d;
+              --color-calendar-graph-day-L4-bg: #ff2a2a;
+            }
+            h2, h3, .field .value, .entry-title {
+              color: #ff4d4d !important;
+            }
+
+      - name: Force crimson palette on generated SVG
+        run: |
+          python3 - <<'EOF'
+          from pathlib import Path
+          p = Path("github-metrics.svg")
+          if not p.exists():
+              raise SystemExit(0)
+          svg = p.read_text(encoding="utf-8")
+          replacements = {
+              "#9be9a8": "#ff9e9e",
+              "#40c463": "#ff5c5c",
+              "#30a14e": "#e02424",
+              "#216e39": "#7f1d1d",
+              "#2ea043": "#ff2a2a",
+              "#3fb950": "#ff4d4d",
+              "#58a6ff": "#ff6b6b",
+              "#1f6feb": "#cc222d",
+          }
+          for old, new in replacements.items():
+              svg = svg.replace(old, new).replace(old.upper(), new)
+          p.write_text(svg, encoding="utf-8")
+          EOF
+
+      - name: Commit updated metrics SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-metrics.svg
+          git diff --staged --quiet || (git commit -m "chore: update red-themed metrics" && git push)
