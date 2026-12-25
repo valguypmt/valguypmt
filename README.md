@@ -32,7 +32,7 @@
 
 <hr>
 
-### 🛠 What I'm Up To
+### ⚒ What I'm Up To
 
 - **Tinkering with Systems:** Constantly exploring how operating systems, networks, web stacks, and security fundamentals piece together from scratch.
 - **Practical Problem-Solving:** My favorite way to learn is by doing, building real tools for real problems, documenting the process on GitHub, breaking files, fixing them, and leveling up and learning more stuff along the way!
