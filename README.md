@@ -21,7 +21,7 @@
       <h3>🖳 What I'm Up To</h3>
       <ul>
         <li><b>Tinkering with Systems:</b> Constantly exploring how operating systems, networks, web stacks, and security fundamentals piece together from scratch.</li>
-        <li><b>Practical Problem-Solving:</b> My favorite way to learn is by doing—building real tools for real problems, documenting the process on GitHub, breaking files, fixing them, and leveling up along the way!</li>
+        <li><b>Practical Problem-Solving:</b> My favorite way to learn is by doing, building real tools for real problems, documenting the process on GitHub, breaking files, fixing them, and leveling up along the way!</li>
         <li><b>Long-Term Goals:</b> Grinding for strong academics, stacking practical certs, and building the practical muscle needed to solve real problems out in the industry.</li>
       </ul>
       <hr>
